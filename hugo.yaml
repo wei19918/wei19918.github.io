@@ -36,6 +36,8 @@ services:
     googleAnalytics:
         id: "G-JVLW3C7KZ5"
 
+enableRobotsTXT: true
+
 pagination:
     pagerSize: 6
 
