@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "香港隨記"
 date = "2024-12-25"
-description = ""
+description = "2024聖誕香港街拍，富士X100VI正片色調記錄太平山夜景與彌敦道人潮"
 tags = [
 
     "photography",

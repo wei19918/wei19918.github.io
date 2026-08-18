@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Pingtan, Fuzhou"
 date = "2021-08-01"
-description = ""
+description = "Pingtan Island, Fujian — China's closest island to Taiwan, with fishing villages, sea swells, and tidal sand crabs"
 tags = [
 
     "photography",

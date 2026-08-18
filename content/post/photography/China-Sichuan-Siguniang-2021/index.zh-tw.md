@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "四姑娘山之行, 四川"
 date = "2021-12-31"
-description = ""
+description = "四姑娘山冬季攝影，哈蘇柯達底片拍雪山，長坪溝遇馬，零下8度夜拍銀河"
 tags = [
 
     "photography",

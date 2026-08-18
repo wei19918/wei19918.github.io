@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "平潭, 福州"
 date = "2021-08-01"
-description = ""
+description = "離台灣最近的平潭島，漁村石厝、釣浪出海與沙灘上的細節世界"
 tags = [
 
     "photography",

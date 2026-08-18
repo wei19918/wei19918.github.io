@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Wondering in HongKong"
 date = "2024-12-25"
-description = ""
+description = "Christmas 2024 Hong Kong — Victoria Peak night view, Lan Kwai Fong streets, and Fujifilm X100VI film tones"
 tags = [
 
     "photography",

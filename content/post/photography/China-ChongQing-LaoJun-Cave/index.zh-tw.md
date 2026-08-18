@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "老君洞，德國領事館, 重慶"
 date = "2020-12-26"
-description = ""
+description = "重慶老君洞太極宮與德國領事館舊址，千年道觀的煙霧與抗戰歷史交織"
 tags = [
 
     "photography",

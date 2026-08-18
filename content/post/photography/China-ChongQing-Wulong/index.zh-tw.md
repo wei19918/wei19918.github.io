@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "武隆 天生三橋, 重慶"
 date = "2020-12-30"
-description = ""
+description = "雨雪中拍武隆天生三橋，《變形金剛4》取景地的喀斯特奇景與蔡司綠意"
 tags = [
 
     "photography",

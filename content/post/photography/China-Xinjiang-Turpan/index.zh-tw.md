@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "再訪吐魯番沙漠, 新疆"
 date = "2023-07-03"
-description = ""
+description = "盛夏再訪吐魯番，庫木塔格沙漠光影、火焰山、高昌古國遺跡與艾丁湖凹地"
 tags = [
 
     "photography",

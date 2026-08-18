@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "霞喀羅古道, 台灣"
 date = "2023-01-07"
-description = ""
+description = "霞喀羅古道楓紅季，萊卡重裝走20公里日據山道，竹林、楓葉與白石吊橋"
 tags = [
 
     "photography",

@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Siguniang, SiChuan"
 date = "2021-12-31"
-description = ""
+description = "Winter at Four Sisters Mountain, Sichuan — Hasselblad on Kodak 120 film at 3900m, horses in Long Ping Valley, and Milky Way at -8°C"
 tags = [
 
     "photography",

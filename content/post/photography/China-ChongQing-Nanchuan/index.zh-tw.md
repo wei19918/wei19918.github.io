@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "山王坪的冬天，南川，重慶"
 date = "2024-12-15"
-description = ""
+description = "南川山王坪冬日雪景，哈蘇黑白底片記錄冰晶、雪樹與林間斜光"
 tags = [
 
     "photography",

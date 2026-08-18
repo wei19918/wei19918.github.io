@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Winter in Shanwangping, Nanchuan, ChongQing"
 date = "2024-12-15"
-description = ""
+description = "Winter at Shanwangping forest park, Nanchuan — snow-dusted pines, ice macro shots, and black-and-white Hasselblad frames"
 tags = [
 
     "photography",

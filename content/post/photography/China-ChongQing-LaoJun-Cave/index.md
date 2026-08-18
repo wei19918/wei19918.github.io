@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Laojun Cave Taoist Temple, Chongqing"
 date = "2020-12-26"
-description = ""
+description = "Laojun Cave, Taoist temple and former German Consulate in Chongqing — incense smoke through Zeiss glass, ancient stone steps, and wartime history"
 tags = [
 
     "photography",

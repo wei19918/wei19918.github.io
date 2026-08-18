@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "2025 Kangding, Sichuan"
 date = "2025-09-13"
-description = ""
+description = "High passes above 4500m in Kangding, Sichuan — Red Lake, Sky City, and racing the sunset at Chongcao Pass"
 tags = [
 
     "photography",

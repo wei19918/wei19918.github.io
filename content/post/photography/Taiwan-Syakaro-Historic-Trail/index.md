@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Syakaro Historic Trail, Taiwan"
 date = "2023-01-07"
-description = ""
+description = "Autumn on Syakaro Historic Trail — 20km of maple forest, Japanese-era mountain paths, and the White Stone suspension bridge"
 tags = [
 
     "photography",

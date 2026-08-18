@@ -2,7 +2,7 @@
 author = "CY Chang"
 title = "Revisit Turpan, Xinjiang"
 date = "2023-07-03"
-description = ""
+description = "Return to Turpan in peak summer — Kumtagh sand dunes, Flaming Mountain, Gaochang Ruins, and Aiding Lake at 154m below sea level"
 tags = [
 
     "photography",
