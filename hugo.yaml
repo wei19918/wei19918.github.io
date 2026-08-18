@@ -29,9 +29,8 @@ languages:
                 subtitle: 技術、生活
 
 services:
-    # Change it to your Disqus shortname before using
     disqus:
-        shortname: "hugo-theme-stack"
+        shortname: ""
     # GA Tracking ID
     googleAnalytics:
         id: "G-JVLW3C7KZ5"
@@ -79,7 +78,7 @@ params:
 
     comments:
         enabled: true
-        provider: disqus
+        provider: giscus
 
         disqusjs:
             shortname:
@@ -140,13 +139,13 @@ params:
             siteName: "" # You must insert a unique identifier here matching the one you registered (See https://cactus.chat/docs/getting-started/quick-start/#register-your-site)
 
         giscus:
-            repo:
-            repoID:
-            category:
-            categoryID:
-            mapping:
-            lightTheme:
-            darkTheme:
+            repo: wei19918/wei19918.github.io
+            repoID: R_kgDONr1f6A
+            category: Announcements
+            categoryID: DIC_kwDONr1f6M4DDqR7
+            mapping: pathname
+            lightTheme: light
+            darkTheme: dark
             reactionsEnabled: 1
             emitMetadata: 0
 
@@ -184,11 +183,11 @@ params:
             # Available values: summary, summary_large_image
             card: summary_large_image
 
-    defaultImage:
-        opengraph:
-            enabled: false
-            local: false
-            src:
+    # defaultImage:
+    #     opengraph:
+    #         enabled: false
+    #         local: false
+    #         src:
 
     colorScheme:
         # Display toggle
