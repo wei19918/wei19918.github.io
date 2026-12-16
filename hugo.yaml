@@ -27,6 +27,9 @@ languages:
         params:
             sidebar:
                 subtitle: 技術、生活
+            comments:
+                giscus:
+                    lang: zh-TW
 
 services:
     disqus:
