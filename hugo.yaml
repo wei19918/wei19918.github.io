@@ -48,7 +48,6 @@ params:
     mainSections:
         - post
     featuredImageField: image
-    defaultImage: 'static/default-cover.png'
     rssFullContent: true
     favicon: # e.g.: favicon placed in `static/favicon.ico` of your site folder, then set this field to `/favicon.ico` (`/` is necessary)
 
@@ -183,11 +182,11 @@ params:
             # Available values: summary, summary_large_image
             card: summary_large_image
 
-    # defaultImage:
-    #     opengraph:
-    #         enabled: false
-    #         local: false
-    #         src:
+    defaultImage:
+        opengraph:
+            enabled: false
+            local: false
+            src:
 
     colorScheme:
         # Display toggle
