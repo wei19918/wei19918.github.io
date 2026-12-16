@@ -1,0 +1,5 @@
+{{/* Keep the homepage list and title paginator on the same page collection. */}}
+{{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+{{ $pages = where $pages "Params.hidden" "!=" true }}
+{{ $pages = where $pages "Params.hideFromHome" "!=" true }}
+{{ return $pages }}

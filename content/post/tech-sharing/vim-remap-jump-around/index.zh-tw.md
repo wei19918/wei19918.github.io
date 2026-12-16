@@ -1,4 +1,5 @@
 +++
+hideFromHome = true
 author = "Meswsoul"
 title = "給普通Developer的Vim學習路線"
 date = "2025-02-01"

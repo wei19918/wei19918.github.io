@@ -1,4 +1,5 @@
 +++
+hideFromHome = true
 author = "Meswsoul"
 title = "Vim Learning Guide, for normal developers like me"
 date = "2025-02-01"
